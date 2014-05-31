@@ -52,7 +52,11 @@ I've provided a simple example to show you how to integrate Tsunami into a basic
 4. `./Tsunami`
 5. This will write Example.vcd to the current directory
 
-At this point you need a way to actually visualise the VCD file.  VCD is a standard file format and can be viewed by any hardware waveform viewer, however, you probably don't have one of those :)  I recommend a free and open source one called "GTKWave" written by the awesome Tony Bybell.  [Get GTKWave here!](http://gtkwave.sourceforge.net/)
+At this point you need a way to actually visualise the VCD file.  VCD is a standard file format and can be viewed by any hardware waveform viewer, however, you probably don't have one of those :)
+
+I recommend a free and open source one called "GTKWave" written by the awesome Tony Bybell.  [Get GTKWave here!](http://gtkwave.sourceforge.net/)
+
+Once you grab that, just open the VCD file that was written out.  You will realise that you will end up spending some time setting up presentation formatting in GTKWave and this can be saved separately from the VCD file for future use.
 
 # Problem Overview
 
