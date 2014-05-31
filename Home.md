@@ -12,7 +12,7 @@ Last Updated: May 30th, 2014
 
 # Introduction
 
-## Tsunami transforms this …
+**Tsunami transforms this …**
 
     TsunamiStartTimeline("MyTimeline", "Test.vcd", (1 * 1024 * 1024));
     {
@@ -39,9 +39,9 @@ Last Updated: May 30th, 2014
     TsunamiFinishTimeline("MyTimeline");
 
 
-## … into this:
+**… into this:**
 
- 
+
  
 Problem Overview
 
