@@ -42,6 +42,18 @@ Tsunami makes it easier to visualise, optimise and debug C/C++ software state ma
 
 ***
 
+# Getting Started with the example
+
+I've provided a simple example to show you how to integrate Tsunami into a basic C program.
+
+1. Open a terminal
+2. Goto to the Tsunami directory
+3. `make release`
+4. `./Tsunami`
+5. This will write Example.vcd to the current directory
+
+At this point you need a way to actually visualise the VCD file.  VCD is a standard file format and can be viewed by any hardware waveform viewer, however, you probably don't have one of those :)  I recommend a free and open source one called "GTKWave" written by the awesome Tony Bybell.  [Get GTKWave here!](http://gtkwave.sourceforge.net/)
+
 # Problem Overview
 
 When I write production and/or performance critical software, it typically involves at least the following areas, often revisited many times over the course of the effort:
