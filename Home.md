@@ -110,9 +110,11 @@ Tsunami was designed with the following goals:
 4. High internal book keeping performance.  Tsunami should have the smallest possible impact on the performance of the application it is measuring.
 5. Re-use of existing standard hardware data file format.  VCD (Value Change Dump) has been around for many years and allows any hardware wave viewer to see the output from Tsunami.
 
-# Tsunami Concepts / Glossary
+# Using Tsunami
 
-Timeline: 
+Here is a picture which shows the most critical APIs being used and the resulting waveforms:
+
+![](https://github.com/cybertube/Tsunami/raw/master/Documentation/Images/TsunamiWorkflowDiagram.png)
 
 # How Tsunami works internally
 
