@@ -1,12 +1,8 @@
 # Tsunami
          
 ![](https://github.com/cybertube/Tsunami/raw/master/Documentation/Images/ASCII_Logo.png)     
-                                                                                                                                                                                          
-A visualisation tool for state machines over time
 
-James A. McCombe
-Last Updated: May 30th, 2014
-
+Tsunami makes it easier to visualise, optimise and debug C/C++ software state machine behaviour over long periods of time.
 
 ***
 
