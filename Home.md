@@ -48,7 +48,7 @@ Last Updated: May 30th, 2014
 
 # Problem Overview
 
-When I write production and/or performance critical software, it typically involves at least the following areas often revisited many times over the course of the effort:
+When I write production and/or performance critical software, it typically involves at least the following areas, often revisited many times over the course of the effort:
 
 1. Figuring out what I want to build
 2. Implementation (writing the code)
