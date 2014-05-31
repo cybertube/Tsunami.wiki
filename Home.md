@@ -1,5 +1,7 @@
 # Tsunami
-                                                                                                                                                                                                        
+         
+![](https://github.com/cybertube/Tsunami/raw/master/Documentation/Images/ASCII_Logo.png)     
+                                                                                                                                                                                          
 A visualisation tool for state machines over time
 
 James A. McCombe
