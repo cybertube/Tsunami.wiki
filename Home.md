@@ -4,6 +4,8 @@
 
 Tsunami makes it easier to visualise, optimise and debug C/C++ software state machine behaviour over long periods of time.
 
+You just add something as simple as a printf() anywhere in your code and it will allow you to visualise the variable changing over time alongside other variables in a hardware waveform viewer.
+
 ***
 
 # Introduction
