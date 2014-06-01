@@ -58,7 +58,7 @@ At this point you need a way to actually visualise the VCD file.  VCD is a stand
 
 I recommend a free and open source one called "GTKWave" written by the awesome Tony Bybell.  [Get GTKWave here!](http://gtkwave.sourceforge.net/)
 
-Once you grab that, just open the VCD file that was written out.  You will realise that you will end up spending some time setting up presentation formatting in GTKWave and this can be saved separately from the VCD file for future use.
+Once you grab that, just open the VCD file that was written out.  You will realise that you will end up spending some time setting up presentation formatting in GTKWave and this can be saved separately from the VCD file for future use using GTKWave.
 
 # Problem Overview
 
@@ -70,7 +70,7 @@ When I write production and/or performance critical software, it typically invol
 4. Basic debugging (ensuring valid pointers, basic logic functionality, etc.)
 5. Tuning / optimisation (ensuring intended operation under real workloads and identifying bottlenecks).
 
-**Tsunami is largely intended to assist with Tuning and Optimisation and potentially for debugging certain problems.**
+**Tsunami is largely intended to assist with Tuning and Optimisation and potentially for debugging certain very insidious logic problems.**
 
 I conceived of Tsunami several years ago when I started doing some hobby hardware architecture work and wanted to write software models to simulate the way a hardware pipeline would behave.  I learned the tools that exist for hardware designers and wanted to make these powerful tools available to software people.  This approach might not be for everyone and other people may have their own things that work for them already.  I’m just sharing what worked for me.
 
