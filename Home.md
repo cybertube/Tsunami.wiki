@@ -4,7 +4,9 @@
 
 Tsunami makes it easier to visualise, optimise and debug C/C++ software state machine behaviour over long periods of time.
 
-You just add something as simple as a printf() anywhere in your code and it will allow you to visualise the variable changing over time alongside other variables in a hardware waveform viewer.
+To use Tsunami, you just need to add calls to a function very similar to printf() anywhere in your code and it will allow you to visualise any number of scalar variables in your code changing over time.
+
+The visualisation uses any standard "waveform viewer" tool which is normally used by hardware designers, but it typically beyond the toolset experience of most software developers.  Tsunami unlocks these powerful tools for software development, analysis and debugging.
 
 ***
 
@@ -34,7 +36,7 @@ You just add something as simple as a printf() anywhere in your code and it will
             TsunamiAdvanceTimeline("MyTimeline");
         }
     }
-    TsunamiFinishTimeline("MyTimeline");
+    TsunamiFlushTimeline("MyTimeline");
 
 
 **… into this:**
@@ -58,7 +60,11 @@ At this point you need a way to actually visualise the VCD file.  VCD is a stand
 
 I recommend a free and open source one called "GTKWave" written by the awesome Tony Bybell.  [Get GTKWave here!](http://gtkwave.sourceforge.net/)
 
-Once you grab that, just open the VCD file that was written out.  You will realise that you will end up spending some time setting up presentation formatting in GTKWave and this can be saved separately from the VCD file for future use using GTKWave.
+Once you grab that, just open the VCD file that was written out, i.e.:
+
+ `./gtkwave MyTsunamiOutputFile.vcd`
+
+When you are in GTKWave, you may want to spend some time setting up presentation formatting of your variables.  This presentation formatting is called a "savefile" and these can be saved separately from the VCD file for future use using GTKWave.
 
 # Problem Overview
 
