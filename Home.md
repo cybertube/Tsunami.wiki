@@ -58,7 +58,7 @@ I've provided a simple example to show you how to integrate Tsunami into a basic
 
 At this point you need a way to actually visualise the VCD file.  VCD is a standard file format and can be viewed by any hardware waveform viewer, however, you probably don't have one of those :)
 
-I recommend a free and open source one called "GTKWave" written by the awesome Tony Bybell.  [Get GTKWave here!](http://gtkwave.sourceforge.net/)
+I recommend a free and open source one called "GTKWave" written by the awesome Tony Bybell.  [One click download of GTKWave here!](http://gtkwave.sourceforge.net/gtkwave.zip) or [Read more here](http://gtkwave.sourceforge.net)
 
 Once you grab that, just open the VCD file that was written out, i.e.:
 
