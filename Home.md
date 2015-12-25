@@ -136,5 +136,4 @@ Tsunami is far from perfect.  It has a number of limitations that will probably 
 
 1. Tsunami timelines are thread safe on Linux/Mac OS X.  I didn’t get around to making them thread safe on Windows threads.
 2. Tsunami calls within a single timeline are never thread safe.  You need to put access to Tsunami within your critical section for multi-threaded apps.  Its pretty light-weight.
-3. Tsunami values are 32-bits and no wider.
-4. The log entry format in Tsunami is not as compact as it could be.  It needs to be at least 32-bits but it currently 96Bytes on 32-bit systems and 128Bytes on 64-bit systems.  I’d like to get it to 64bits on all systems.
+3. All Tsunami values are 64-bit integers.
