@@ -14,7 +14,7 @@ The visualisation uses any standard "waveform viewer" tool which is normally use
 
 **Tsunami transforms this …**
 
-    TsunamiStartTimeline("MyTimeline", "Test.vcd", (1 * 1024 * 1024));
+    TsunamiStartTimeline("MyTimeline", "Test.vcd", TSUNAMI_DEFAULT_LOGSIZE);
     {
         uint32_t i, q;
 
