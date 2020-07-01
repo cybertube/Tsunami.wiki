@@ -134,6 +134,8 @@ Tsunami’s internal log is a circular buffer containing a fixed data structure 
 
 Tsunami is far from perfect.  It has a number of limitations that will probably get fixed gradually depending on whether they present a real problem:
 
-1. Tsunami timelines are thread safe on Linux/Mac OS X.  I didn’t get around to making them thread safe on Windows threads.
-2. Tsunami calls within a single timeline are never thread safe.  You need to put access to Tsunami within your critical section for multi-threaded apps.  Its pretty light-weight.
-3. All Tsunami values are 64-bit integers.
+1. Thread safety
+  1a. Multiple threads **cannot** concurrently **operate on the same** timeline and unexpected results will ensue if you try.  You are responsible for placing Tsunami calls within a critical section.
+  1b. Multiple thread **can** concurrently **operate on different** timelines without issue.
+  1c. TsunamiStartTimeline() can be called concurrently on Linux/MacOSX.  Windows will currently require your use of a critical section around this.
+2. All Tsunami values are 64-bit integers.
